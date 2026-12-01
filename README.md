@@ -18,16 +18,51 @@ The [Steam Games Dataset](https://www.kaggle.com/datasets/artermiloff/steam-game
 
 ## Built with
 - Python and pandas, in Google Colab
-- Coming soon: my outside tool
+- Matplotlib for outside tool, Google Colab for running and reading the notebook
+- Github for storing and running the project
+- Pandas for filtering, storing, and analyzing data
 
 ## How to run it
-Coming soon
+1. Open `Game_Of_The_Week!.ipynb` in Google Colab from this GitHub repository.
+2. Run the data-loading cell to read `steam_games.csv` directly from GitHub (`raw.githubusercontent.com/Ethan06lu/Game-of-the-Week-/main/steam_games.csv`).
+3. Run the analysis functions and visualization cells to inspect player ratings, critic feedback, and peak concurrent players.
+
 
 ## Example output
-Coming soon
+TOP PLAYER-RATED GAMES (pct_pos_total)
+Rank | Game                        | Pos % | Total Reviews | Metacritic
+-----+-----------------------------+-------+---------------+-----------
+1    | HoloCure - Save the Fans!   | 99%   | 37,057        | N/A
+2    | Stardew Valley              | 98%   | 733,626       | 89
+3    | People Playground           | 98%   | 258,453       | N/A
+4    | Hades                       | 98%   | 255,511       | 93
+5    | Vampire Survivors           | 98%   | 234,756       | 86
+
+HIGHEST PEAK CONCURRENT PLAYERS (peak_ccu)
+Rank | Game                        | Peak CCU  | Pos %
+-----+-----------------------------+-----------+------
+1    | Counter-Strike 2            | 1,212,356 | 86%
+2    | Monster Hunter Wilds        | 703,236   | 62%
+3    | PUBG: BATTLEGROUNDS         | 616,738   | 59%
+4    | Dota 2                      | 555,977   | 81%
+5    | Split Fiction               | 201,694   | 98%
+
+CRITIC HIGHLIGHTS (TOP PLAYER-RATED GAMES)
+Game           | Pos % | Metacritic | Sample Critic Feedback
+---------------+-------+------------+--------------------------------------------------
+Stardew Valley | 98%   | 89         | Giant Bomb (5/5), Destructoid (95), CGMagazine (95)
+Hades          | 98%   | 93         | IGN (9/10), TheSixthAxis (10/10), Destructoid (9/10)
+Balatro        | 98%   | 90         | PC Gamer (91), Xbox Era (10), ScreenRant (5 Stars)
 
 ## AI Use Disclosure
-Coming soon
+I used AI tools while completing this project: Yes. Tools used: Gemini and Claude. What I asked AI for: help debugging GitHub/CSV loading errors, drafting the SteamPromptDat class and matplotlib bar graphs, and formatting the README.md.
+
+What I added, changed, or fixed: I edited and ran the code in Google Colab, connected the dataset from GitHub, checked the outputs, and updated the project description and tables.
+
+What I designed and wrote myself: I came up with the Game Of The Week! idea and sub-questions, wrote some of the Python code and analysis functions myself, and handled the initial setup before Step 2.
+
+I understand every line of code I am submitting: Yes
+
 
 ## Author
 Ethan Lu
